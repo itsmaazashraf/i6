@@ -1,0 +1,8 @@
+services:
+  github-commit-explorer:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - GITHUB_TOKEN=${GITHUB_TOKEN:-}
